@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sweeply – czyszczenie, tryb gry i kontrola PC w jednej aplikacji</title>
+<meta name="description" content="Sweeply 1.6: czyści dysk, pokazuje mapę dysku, przyspiesza komputer do gier, pilnuje sterowników i pokazuje baterie Twoich urządzeń. Wersja podstawowa za darmo, Sweeply Plus od 12,99 zł.">
+<meta name="theme-color" content="#0f1620">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="Sweeply – czysty i szybki komputer">
+<meta property="og:description" content="Czyszczenie, tryb gry, sterowniki i baterie urządzeń w jednej aplikacji.">
+<meta property="og:image" content="/logo.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="glow"></div>
+
+<header class="nav"><div class="wrap">
+  <a class="brand" href="/"><img src="/logo.svg" alt="" width="34" height="34">Sweeply</a>
+  <nav>
+    <a href="#funkcje">Funkcje</a>
+    <a href="#nowosci">Nowości 1.6</a>
+    <a href="#zrzuty">Zrzuty</a>
+    <a href="#porownanie">Podstawowa vs Plus</a>
+    <a href="#cennik">Cennik</a>
+    <a href="#faq">FAQ</a>
+    <a class="btn sm" href="#cennik">Kup Plus</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="pill ver"><b>●</b> Nowość: wersja 1.6, szybsze skanowanie, „Co urosło” na dysku i czyszczenie z harmonogramu</span>
+    <h1>Czysty komputer.<br><em>Zero zbędnego bałaganu.</em></h1>
+    <p class="lead">Sweeply czyści dysk, wyłącza to, co spowalnia grę, pilnuje sterowników i pokazuje baterię myszy, klawiatury i padów. Wszystko w jednej, szybkiej aplikacji.</p>
+    <div class="cta">
+      <a class="btn" id="dlBtn" href="https://github.com/Fryzmek/Sweeply/releases/latest/download/Sweeply.exe">⬇ Pobierz za darmo</a>
+      <a class="btn ghost" href="#cennik">Zobacz Sweeply Plus</a>
+      <a class="btn" id="trialHero" href="/?trial=1" style="display:none">✨ Wypróbuj Plus 7 dni za 0 zł</a>
+    </div>
+    <p class="note">Windows 10 / 11 · 64-bit · wersja podstawowa nie wymaga konta<span id="dlCount" style="display:none"> · <b id="dlCountNum">0</b> pobrań</span></p>
+  </div>
+
+  <div class="mock" aria-hidden="true">
+    <div class="bar"><i></i><i></i><i></i></div>
+    <div class="body">
+      <div class="side"><div class="on">🏠 Start</div><div>💽 Analiza dysku</div><div>🧹 Czyszczenie</div><div>🎮 Tryb Granie</div><div>🔧 Sterowniki</div><div>🔋 Baterie</div></div>
+      <div class="main">
+        <div class="hero-card">Witaj w Sweeply<small>Wybierz moduł albo zacznij od szybkiego czyszczenia.</small></div>
+        <div class="grid">
+          <div class="tile"><b>Pamięć RAM</b>12,5 / 31,6 GB<div class="meter"><span style="width:39%"></span></div></div>
+          <div class="tile"><b>Dysk C:</b>427 GB wolne<div class="meter"><span style="width:58%"></span></div></div>
+          <div class="tile"><b>Tryb Granie</b>Wyłączony<div class="meter"><span style="width:8%"></span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="funkcje"><div class="wrap">
+  <div class="eyebrow">Co potrafi Sweeply</div>
+  <h2>Wszystko, czego potrzebuje porządny PC</h2>
+  <p class="sub">Bez reklam, bez „optymalizatorów”, które robią więcej szkody niż pożytku. Każda operacja jest pokazana przed wykonaniem, a usuwanie trafia do Kosza.</p>
+  <div class="features">
+    <div class="feat"><div class="ic">💽</div><h3>Analiza dysku</h3><p>Przeglądaj foldery i pliki jak w eksploratorze, zobacz co zajmuje miejsce i przenieś zbędne rzeczy do Kosza.</p></div>
+    <div class="feat"><div class="ic">🧹</div><h3>Czyszczenie plików</h3><p>Pliki tymczasowe, cache aplikacji, Kosz i śmieci przeglądarek (bez ruszania haseł i logowań) + harmonogram.</p></div>
+    <div class="feat"><div class="ic">🎮</div><h3>Tryb Granie</h3><p>Zamyka programy w tle, przełącza plan zasilania na wydajny i jednym kliknięciem przywraca wszystko po grze.</p></div>
+    <div class="feat"><div class="ic">🚀</div><h3>Autostart i procesy</h3><p>Zobacz, co spowalnia start systemu i które procesy zjadają RAM. Zamknij je bez Menedżera zadań.</p></div>
+    <div class="feat"><div class="ic">🩺</div><h3>Raport zdrowia PC</h3><p>Ocena komputera w punktach: dyski, pamięć, autostart i system. Z podpowiedziami, co poprawić.</p></div>
+    <div class="feat"><div class="ic">🔧</div><h3>Sprzęt i sterowniki</h3><p>Lista sterowników z podsumowaniem, filtrem starych wersji i aktualizacją z Windows Update i katalogu Microsoft. Z punktem przywracania pod ręką.</p></div>
+    <div class="feat"><div class="ic">⬆️</div><h3>Aktualizacja programów <span class="tag">PLUS</span></h3><p>Sprawdza zainstalowane programy i aktualizuje je za jednym kliknięciem. Gdy trzeba uprawnień administratora, Sweeply sam o nie poprosi i dokończy aktualizację.</p></div>
+    <div class="feat"><div class="ic">🔄</div><h3>Samoaktualizacja</h3><p>Nowa wersja Sweeply pojawia się od razu na stronie głównej. Jedno kliknięcie pobiera ją, podmienia program i uruchamia ponownie. Można też włączyć aktualizacje automatyczne.</p></div>
+    <div class="feat"><div class="ic">🎨</div><h3>Motywy kolorystyczne</h3><p>Ciemny, jasny, AMOLED, fiolet, zieleń, ocean i więcej. Wybierasz kafelek z podglądem i zmiana działa od razu. Jest też motyw świąteczny.</p></div>
+    <div class="feat"><div class="ic">🔋</div><h3>Baterie urządzeń <span class="tag">PLUS</span></h3><p>Poziom baterii myszy, klawiatur, słuchawek i padów, także jako ikonki przy zegarze. Dla laptopa: zdrowie baterii, zużycie i cykle.</p></div>
+    <div class="feat"><div class="ic">💽</div><h3>Zdrowie dysków <span class="tag">PLUS</span></h3><p>Stan SSD i HDD: zdrowie, temperatura, zużycie i godziny pracy.</p></div>
+    <div class="feat"><div class="ic">🧬</div><h3>Duplikaty <span class="tag">PLUS</span></h3><p>Znajdź identyczne pliki po sumie SHA-256 i odzyskaj gigabajty bez ryzyka pomyłki.</p></div>
+    <div class="feat"><div class="ic">🧩</div><h3>Rejestr z kopią <span class="tag">PLUS</span></h3><p>Bezpieczne porządkowanie rejestru z automatyczną kopią zapasową i możliwością cofnięcia.</p></div>
+  </div>
+</div></section>
+
+<section id="nowosci"><div class="wrap">
+  <div class="eyebrow">Wersja 1.6</div>
+  <h2>Co nowego w Sweeply 1.6</h2>
+  <p class="sub">Szybciej, wygodniej i z lepszym wglądem w to, co zjada miejsce.</p>
+  <div class="features">
+    <div class="feat new"><div class="ic">⚡</div><h3>Szybsze skanowanie</h3><p>Analiza dysku, duże pliki, typy plików, duplikaty i czyszczenie plików działają równolegle i kończą się wyraźnie szybciej.</p></div>
+    <div class="feat new"><div class="ic">📈</div><h3>Co urosło od ostatniego skanu</h3><p>Sweeply porównuje dwa ostatnie skany dysku i pokazuje foldery, które najbardziej urosły albo zmalały.</p></div>
+    <div class="feat new"><div class="ic">💾</div><h3>Zapamiętany skan dysku</h3><p>Po uruchomieniu od razu widzisz wynik ostatniego skanu, bez czekania. Odświeżysz go jednym kliknięciem.</p></div>
+    <div class="feat new"><div class="ic">🔎</div><h3>Szukanie w folderze</h3><p>Pole wyszukiwania nad listą plików i folderów filtruje wyniki po nazwie, z polskimi znakami lub bez.</p></div>
+    <div class="feat new"><div class="ic">🗓️</div><h3>Czyszczenie z Harmonogramu zadań</h3><p>Uruchom Sweeply z parametrem <code>--quick-clean</code>, a posprząta po cichu, bez okna. Wynik zapisze w dzienniku.</p></div>
+    <div class="feat new"><div class="ic">❤️</div><h3>Trend wyniku zdrowia</h3><p>Raport zdrowia PC pokazuje, jak zmieniał się Twój wynik w czasie, a nie tylko jedną liczbę.</p></div>
+    <div class="feat new"><div class="ic">🧹</div><h3>Drobne poprawki</h3><p>Szersza kolumna z nazwami w liście dysku i porządek w przyciskach Narzędzi.</p></div>
+  </div>
+</div></section>
+
+<section id="zrzuty"><div class="wrap">
+  <div class="eyebrow">Zrzuty ekranu</div>
+  <h2>Zobacz, jak to wygląda</h2>
+  <p class="sub">Kilka ekranów z aplikacji.</p>
+  <div class="shots">
+    <figure><img src="/mapa-dysku.png" alt="Mapa dysku w Sweeply: wykres największych folderów" loading="lazy" width="960" height="600"><figcaption>Mapa dysku</figcaption></figure>
+    <figure><img src="/narzedzia.png" alt="Narzędzia systemowe w Sweeply" loading="lazy" width="960" height="600"><figcaption>Narzędzia systemowe</figcaption></figure>
+    <figure><img src="/uslugi.png" alt="Zarządzanie usługami Windows w Sweeply" loading="lazy" width="960" height="600"><figcaption>Usługi Windows</figcaption></figure>
+    <figure><img src="/baterie.png" alt="Baterie urządzeń z ładowaniem i czasem do pełna" loading="lazy" width="960" height="600"><figcaption>Baterie urządzeń</figcaption></figure>
+    <figure><img src="/raport-zdrowia.png" alt="Raport zdrowia PC z kontrolą startu systemu" loading="lazy" width="960" height="600"><figcaption>Raport zdrowia PC</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="porownanie"><div class="wrap">
+  <div class="eyebrow">Porównanie</div>
+  <h2>Podstawowa jest darmowa. Plus daje resztę.</h2>
+  <p class="sub">Możesz używać Sweeply bez płacenia. Plus odblokowuje moduły dla wymagających.</p>
+  <table class="compare">
+    <thead><tr><th>Funkcja</th><th>Podstawowa</th><th>Plus</th></tr></thead>
+    <tbody>
+      <tr><td>Analiza dysku i czyszczenie plików</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Autostart, programy i gry</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Tryb Granie, RAM, duże pliki, cache</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Raport zdrowia PC</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Sprzęt i sterowniki</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Motywy kolorystyczne i powiadomienie o aktualizacji</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Mapa dysku, usługi Windows, podsumowanie tygodnia, Ctrl+K</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+      <tr><td>Baterie urządzeń + ikony w zasobniku (ładowanie, czas do pełna)</td><td class="no">—</td><td class="yes">✓</td></tr>
+      <tr><td>Raport prywatności</td><td class="no">—</td><td class="yes">✓</td></tr>
+      <tr><td>Kopia ustawień na koncie</td><td class="no">—</td><td class="yes">✓</td></tr>
+      <tr><td>Zdrowie dysków (SMART)</td><td class="no">—</td><td class="yes">✓</td></tr>
+      <tr><td>Wyszukiwarka duplikatów</td><td class="no">—</td><td class="yes">✓</td></tr>
+      <tr><td>Optymalizacja rejestru z kopią</td><td class="no">—</td><td class="yes">✓</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section id="cennik"><div class="wrap">
+  <div class="eyebrow">Cennik</div>
+  <h2>Wybierz plan Sweeply Plus</h2>
+  <p class="sub">Klucz dostajesz od razu po płatności. Jeden klucz = jeden komputer (przeniesienie możliwe po kontakcie z pomocą).</p>
+  <div class="plans" id="plans"><div class="spinner" role="status" aria-label="Ładowanie"></div></div>
+  <p class="note" id="payInfo"></p>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:820px">
+  <div class="eyebrow">FAQ</div>
+  <h2>Najczęstsze pytania</h2>
+  <details><summary>Czy Sweeply jest bezpieczny?</summary><p>Każda destrukcyjna operacja jest poprzedzona listą i potwierdzeniem. Pliki z analizy dysku trafiają do Kosza, rejestr ma kopię zapasową, a procesy systemowe są chronione.</p></details>
+  <details><summary>Jak aktywuję klucz?</summary><p>Otwórz Sweeply → „Licencja i aktywacja” → wklej klucz → „Aktywuj klucz”. Klucz przypisuje się do pierwszego komputera, na którym go użyjesz.</p></details>
+  <details><summary>Co jeśli nie mam internetu?</summary><p>Plus działa offline do 7 dni od ostatniego potwierdzenia przez serwer. Po powrocie internetu licencja sprawdza się automatycznie.</p></details>
+  <details><summary>Zmieniam komputer – co z kluczem?</summary><p>Napisz do nas, a zwolnimy przypisanie klucza do poprzedniego komputera.</p></details>
+  <details><summary>Czy mogę dostać fakturę?</summary><p>Tak — napisz na adres pomocy podając numer zamówienia i dane do faktury.</p></details>
+  <details><summary>Czy mogę zwrócić zakup?</summary><p>Tak, w ciągu 14 dni od zakupu, jeśli klucz nie został aktywowany. Szczegóły w <a href="/regulamin.html">regulaminie</a>.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div>© <span id="yr"></span> Sweeply · <a id="mail" href="#">kontakt</a></div>
+  <div class="links"><a href="/regulamin.html">Regulamin</a><a href="/prywatnosc.html">Polityka prywatności</a></div>
+</div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <form class="dialog" id="orderForm" novalidate>
+    <h3 id="mTitle">Zamówienie</h3>
+    <p class="sum" id="mSum"></p>
+    <label class="f" for="email">E-mail (na niego wyślemy klucz)</label>
+    <input type="email" id="email" autocomplete="email" placeholder="ty@example.com" required>
+    <label class="f" for="promo">Kod rabatowy (opcjonalnie)</label>
+    <input type="text" id="promo" autocomplete="off" placeholder="np. START20" maxlength="24">
+    <div class="sum" id="promoMsg"></div>
+    <label class="check"><input type="checkbox" id="terms"><span>Akceptuję <a href="/regulamin.html" target="_blank" rel="noopener">regulamin</a> i <a href="/prywatnosc.html" target="_blank" rel="noopener">politykę prywatności</a>.</span></label>
+    <div class="err" id="err" role="alert"></div>
+    <div class="row"><button type="button" class="btn ghost" id="cancel">Anuluj</button><button class="btn" id="pay" type="submit">Przejdź do płatności</button></div>
+  </form>
+</div>
+
+<script src="/app.js" defer></script>
+</body>
+</html>
